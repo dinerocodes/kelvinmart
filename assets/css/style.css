@@ -17,7 +17,7 @@
   --black-color2: #1d1d1d;
   --title-color: #13141a;
   --text-color: #5e5e5e;
-  --primary-color1: #067E80;
+  --primary-color1: #067e80;
 }
 
 /*================================================
@@ -30504,7 +30504,11 @@ button {
   border-color: var(--primary-color1);
 }
 e
-.product-category-page .single-category-wrap .slider-btn-group .slider-btn svg {
+  .product-category-page
+  .single-category-wrap
+  .slider-btn-group
+  .slider-btn
+  svg {
   fill: var(--title-color);
 }
 
@@ -32556,67 +32560,6 @@ e
 
 /*# sourceMappingURL=style.css.map */
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* =====================================
    MODERN AUTOMOTIVE HEADER
 ===================================== */
@@ -33533,134 +33476,376 @@ e
   }
 }
 
-
 /* Reduce mobile header spacing */
 @media screen and (max-width: 991px) {
-    .modern-header .header-main {
-        padding: 8px 0 !important;
-    }
+  .modern-header .header-main {
+    padding: 8px 0 !important;
+  }
 
-    .modern-header .header-container {
-        padding-left: 12px !important;
-        padding-right: 12px !important;
-        gap: 8px !important;
-    }
+  .modern-header .header-container {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+    gap: 8px !important;
+  }
 
-    .modern-header .header-logo {
-        margin: 0 !important;
-    }
+  .modern-header .header-logo {
+    margin: 0 !important;
+  }
 
-    .modern-header .header-actions {
-        margin: 0 !important;
-        padding: 0 !important;
-    }
+  .modern-header .header-actions {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
 
-    .modern-header .mobile-menu-toggle {
-        margin: 0 !important;
-        padding: 8px !important;
-    }
+  .modern-header .mobile-menu-toggle {
+    margin: 0 !important;
+    padding: 8px !important;
+  }
 }
 
 /* Extra adjustment for small phones */
 @media screen and (max-width: 480px) {
-    .modern-header .header-main {
-        padding: 5px 0 !important;
-    }
+  .modern-header .header-main {
+    padding: 5px 0 !important;
+  }
 
-    .modern-header .header-container {
-        padding-left: 8px !important;
-        padding-right: 8px !important;
-    }
+  .modern-header .header-container {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
 }
-
-
 
 /* =========================================
    BALANCED MOBILE HEADER
 ========================================= */
 
 @media screen and (max-width: 991px) {
+  .modern-header .header-main {
+    height: 65px !important;
+    min-height: 65px !important;
+    padding: 0 !important;
+  }
 
-    .modern-header .header-main {
-        height: 65px !important;
-        min-height: 65px !important;
-        padding: 0 !important;
-    }
+  .modern-header .header-main > .header-container {
+    height: 85px !important;
+    min-height: 85px !important;
+    width: 100% !important;
+    padding: 0 14px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
 
-    .modern-header .header-main > .header-container {
-        height: 85px !important;
-        min-height: 85px !important;
-        width: 100% !important;
-        padding: 0 14px !important;
-        margin: 0 !important;
-        box-sizing: border-box !important;
-    }
+  .modern-header .header-logo {
+    width: auto !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
 
-    .modern-header .header-logo {
-        width: auto !important;
-        min-width: 0 !important;
-        margin: 0 !important;
-    }
-
-    .modern-header .header-logo img {
+  .modern-header .header-logo img {
     width: 135px !important;
     min-width: 0 !important;
     max-width: 125px !important;
     height: auto !important;
-}
+  }
 
-    .modern-header .header-actions {
-        display: flex !important;
-        align-items: center !important;
-        gap: 9px !important;
-        margin-left: auto !important;
-        padding: 0 !important;
-    }
+  .modern-header .header-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 9px !important;
+    margin-left: auto !important;
+    padding: 0 !important;
+  }
 
-    .modern-header .cart-trigger,
-    .modern-header .mobile-menu-toggle {
-        width: 40px !important;
-        min-width: 40px !important;
-        height: 40px !important;
-        margin: 0 !important;
-    }
+  .modern-header .cart-trigger,
+  .modern-header .mobile-menu-toggle {
+    width: 40px !important;
+    min-width: 40px !important;
+    height: 40px !important;
+    margin: 0 !important;
+  }
 
-    .modern-header .mobile-menu-toggle {
-        padding: 8px !important;
-        gap: 5px !important;
-    }
+  .modern-header .mobile-menu-toggle {
+    padding: 8px !important;
+    gap: 5px !important;
+  }
 
-    .modern-header .mobile-menu-toggle span {
-        width: 23px !important;
-    }
+  .modern-header .mobile-menu-toggle span {
+    width: 23px !important;
+  }
 }
 
 @media screen and (max-width: 480px) {
+  .modern-header .header-main,
+  .modern-header .header-main > .header-container {
+    height: 80px !important;
+    min-height: 80px !important;
+  }
 
-    .modern-header .header-main,
-    .modern-header .header-main > .header-container {
-        height: 80px !important;
-        min-height: 80px !important;
-    }
+  .modern-header .header-main > .header-container {
+    padding: 0 10px !important;
+  }
 
-    .modern-header .header-main > .header-container {
-        padding: 0 10px !important;
-    }
+  .modern-header .header-logo img {
+    width: 150px !important;
+    max-width: 150px !important;
+  }
 
-    .modern-header .header-logo img {
-        width: 150px !important;
-        max-width: 150px !important;
-    }
+  .modern-header .header-actions {
+    gap: 7px !important;
+  }
 
-    .modern-header .header-actions {
-        gap: 7px !important;
-    }
-
-    .modern-header .cart-trigger,
-    .modern-header .mobile-menu-toggle {
-        width: 38px !important;
-        min-width: 38px !important;
-        height: 38px !important;
-    }
+  .modern-header .cart-trigger,
+  .modern-header .mobile-menu-toggle {
+    width: 38px !important;
+    min-width: 38px !important;
+    height: 38px !important;
+  }
 }
 
+/* =====================================
+   KELVINMART PRE-ORDER INFORMATION
+===================================== */
+
+.pre-order-info {
+  background: #151515;
+  padding: 42px 35px;
+  border-radius: 14px;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.1);
+}
+
+/* Decorative accent */
+.pre-order-info::before {
+  content: "";
+  position: absolute;
+  top: -90px;
+  right: -90px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: rgba(217, 10, 44, 0.1);
+  pointer-events: none;
+}
+
+.pre-order-info .content {
+  position: relative;
+  z-index: 1;
+}
+
+.pre-order-info .sub-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.pre-order-dot {
+  width: 8px;
+  height: 8px;
+  background: #d90a2c;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(217, 10, 44, 0.8);
+}
+
+.pre-order-info h2 {
+  color: #ffffff;
+  font-size: 36px;
+  line-height: 1.25;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.pre-order-info h2 span {
+  color: #d90a2c;
+}
+
+.pre-order-info .content > p {
+  color: #bdbdbd;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+.pre-order-info .content > .pre-order-intro {
+  color: #eeeeee;
+  font-size: 15px;
+}
+
+/* Process container */
+
+.pre-order-process {
+  background: #202020;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 25px 22px;
+}
+
+.process-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  margin-bottom: 5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.process-label {
+  color: #d90a2c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  display: block;
+  margin-bottom: 7px;
+}
+
+.process-heading h5 {
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.process-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(217, 10, 44, 0.12);
+  color: #d90a2c;
+  border-radius: 50%;
+  font-size: 19px;
+}
+
+/* Process steps */
+
+.process-steps {
+  padding-top: 10px;
+}
+
+.process-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 15px 0;
+  position: relative;
+}
+
+.process-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 19px;
+  top: 55px;
+  height: calc(100% - 30px);
+  width: 1px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.step-number {
+  min-width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(217, 10, 44, 0.13);
+  color: #d90a2c;
+  border: 1px solid rgba(217, 10, 44, 0.35);
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 800;
+  position: relative;
+  z-index: 1;
+}
+
+.step-content h6 {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 2px 0 6px;
+}
+
+.step-content p {
+  color: #a9a9a9;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Bottom note */
+
+.pre-order-note {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  background: rgba(217, 10, 44, 0.1);
+  border: 1px solid rgba(217, 10, 44, 0.22);
+  border-radius: 10px;
+}
+
+.note-icon {
+  min-width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d90a2c;
+  color: #ffffff;
+  border-radius: 9px;
+  font-size: 20px;
+}
+
+.pre-order-note h6 {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.pre-order-note p {
+  color: #bdbdbd;
+  font-size: 12px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+  .pre-order-info {
+    padding: 35px 28px;
+  }
+
+  .pre-order-info h2 {
+    font-size: 31px;
+  }
+}
+
+@media (max-width: 576px) {
+  .pre-order-info {
+    padding: 28px 20px;
+  }
+
+  .pre-order-info h2 {
+    font-size: 27px;
+  }
+
+  .pre-order-process {
+    padding: 20px 15px;
+  }
+
+  .process-heading h5 {
+    font-size: 17px;
+  }
+
+  .pre-order-note {
+    padding: 14px;
+  }
+}
